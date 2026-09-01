@@ -8,31 +8,25 @@
     box-sizing: border-box;
 }
 
-
 html {
     scroll-behavior: smooth;
 }
 
-
 body {
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
-
     background-color: #f7f7f7;
     color: #222;
 }
-
 
 a {
     text-decoration: none;
     color: inherit;
 }
 
-
 img {
     max-width: 100%;
 }
-
 
 
 /* ========================================
@@ -41,7 +35,6 @@ img {
 
 header {
     background-color: rgba(255, 255, 255, 0.95);
-
     border-bottom: 1px solid #dddddd;
 
     position: sticky;
@@ -50,44 +43,34 @@ header {
     z-index: 1000;
 }
 
-
 nav {
-    max-width: 1100px;
-
+    max-width: 1400px;
     margin: auto;
-
-    padding: 20px 30px;
+    padding: 20px 40px;
 
     display: flex;
-
     justify-content: space-between;
     align-items: center;
 }
-
 
 .logo {
     font-size: 1.3rem;
 }
 
-
 .nav-links {
     list-style: none;
 
     display: flex;
-
     gap: 30px;
 }
-
 
 .nav-links a {
     transition: opacity 0.2s ease;
 }
 
-
 .nav-links a:hover {
     opacity: 0.55;
 }
-
 
 
 /* ========================================
@@ -95,86 +78,67 @@ nav {
    ======================================== */
 
 .hero {
-    max-width: 1100px;
-
+    max-width: 1400px;
     min-height: 80vh;
 
     margin: auto;
-
-    padding: 100px 30px;
+    padding: 100px 40px;
 
     display: flex;
     align-items: center;
 }
-
 
 .hero-content {
     width: 100%;
 
     display: grid;
-
     grid-template-columns: 1.25fr 0.75fr;
 
     gap: 80px;
-
     align-items: center;
 }
 
-
 .hero-text {
-    max-width: 680px;
+    max-width: 750px;
 }
-
 
 .eyebrow {
     margin-bottom: 20px;
 
     font-size: 0.85rem;
-
     letter-spacing: 2.5px;
-
     text-transform: uppercase;
 
     color: #555;
 }
 
-
 .hero h1 {
     margin-bottom: 28px;
 
     font-size: 4.7rem;
-
     line-height: 1;
 }
 
-
 .hero-description {
-    max-width: 650px;
+    max-width: 700px;
 
     font-size: 1.45rem;
-
     font-weight: 600;
-
     line-height: 1.55;
 
     color: #444;
 }
 
-
 .hero-photo {
     display: flex;
-
     justify-content: flex-end;
 }
 
-
 .hero-photo img {
     width: 100%;
-
-    max-width: 330px;
+    max-width: 380px;
 
     aspect-ratio: 4 / 5;
-
     object-fit: cover;
 
     border-radius: 18px;
@@ -182,17 +146,13 @@ nav {
     display: block;
 }
 
-
 .hero-buttons {
     margin-top: 35px;
 
     display: flex;
-
     flex-wrap: wrap;
-
     gap: 12px;
 }
-
 
 
 /* ========================================
@@ -207,36 +167,28 @@ nav {
     border-radius: 6px;
 
     font-size: 1rem;
-
     font-weight: 500;
-
     line-height: 1.2;
 
     transition: all 0.2s ease;
 }
 
-
 .primary-button {
     background-color: #222;
-
     color: white;
 }
-
 
 .primary-button:hover {
     opacity: 0.8;
 }
 
-
 .secondary-button {
     border: 1px solid #222;
 }
 
-
 .secondary-button:hover {
     background-color: #eeeeee;
 }
-
 
 
 /* ========================================
@@ -244,34 +196,28 @@ nav {
    ======================================== */
 
 .section {
-    max-width: 1100px;
+    max-width: 1400px;
 
     margin: auto;
-
-    padding: 100px 30px;
+    padding: 100px 40px;
 }
-
 
 .section-heading {
     margin-bottom: 50px;
 }
 
-
 .section-number {
     margin-bottom: 5px;
 
     font-size: 0.75rem;
-
     letter-spacing: 2px;
 
     color: #777;
 }
 
-
 .section-heading h2 {
-    font-size: 2.5rem;
+    font-size: 2.8rem;
 }
-
 
 
 /* ========================================
@@ -282,41 +228,32 @@ nav {
     width: 100%;
 
     display: grid;
-
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
 
-    gap: 55px;
-
+    gap: 70px;
     align-items: center;
 }
 
-
 .about-content {
     width: 100%;
-
     max-width: none;
 }
 
-
 .about-content p {
-    margin-bottom: 22px;
+    margin-bottom: 24px;
 
-    font-size: 1.05rem;
-
+    font-size: 1.15rem;
     line-height: 1.75;
 
     color: #444;
 }
 
-
 .about-content p:last-child {
     margin-bottom: 0;
 }
 
-
 .about-collage {
     width: 100%;
-
     min-width: 0;
 
     overflow: hidden;
@@ -324,21 +261,17 @@ nav {
     border-radius: 2px;
 }
 
-
 .about-collage img {
     width: 100%;
-
     height: 100%;
 
-    max-height: 520px;
+    max-height: 600px;
 
     object-fit: cover;
-
     display: block;
 
     border-radius: 1px;
 }
-
 
 
 /* ========================================
@@ -349,59 +282,47 @@ nav {
     background-color: white;
 
     border: 1px solid #dddddd;
-
     border-radius: 14px;
 
     overflow: hidden;
 }
 
-
 .full-project {
-    padding: 50px;
+    padding: 55px;
 
     margin-bottom: 70px;
 }
-
 
 .project-number {
     margin-bottom: 18px;
 
     font-size: 0.75rem;
-
     letter-spacing: 2px;
-
     text-transform: uppercase;
 
     color: #999;
 }
 
-
 .project-header {
     margin-bottom: 30px;
 }
-
 
 .project-type {
     margin-bottom: 8px;
 
     font-size: 0.75rem;
-
     letter-spacing: 1.5px;
-
     text-transform: uppercase;
 
     color: #777;
 }
 
-
 .project-header h3 {
-    max-width: 850px;
+    max-width: 1000px;
 
-    font-size: 2.2rem;
-
+    font-size: 2.4rem;
     line-height: 1.25;
 }
-
 
 
 /* ========================================
@@ -410,16 +331,14 @@ nav {
 
 .research-showcase {
     display: grid;
-
     grid-template-columns: 1fr 1fr;
 
-    gap: 35px;
+    gap: 40px;
 
     align-items: stretch;
 
     margin-bottom: 45px;
 }
-
 
 
 /* ========================================
@@ -428,16 +347,193 @@ nav {
 
 .research-left {
     display: flex;
-
     flex-direction: column;
 
     gap: 16px;
 }
 
 
+/* ========================================
+   RESEARCH MEDIA CAROUSEL
+   ======================================== */
+
+.research-carousel {
+    position: relative;
+
+    width: 100%;
+}
+
+.carousel-viewport {
+    position: relative;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background-color: #eeeeee;
+}
+
+.carousel-slide {
+    display: none;
+
+    position: relative;
+
+    width: 100%;
+    margin: 0;
+}
+
+.carousel-slide.is-active {
+    display: block;
+}
+
+.carousel-slide img,
+.carousel-slide video {
+    width: 100%;
+    height: 460px;
+
+    display: block;
+
+    object-fit: contain;
+
+    background-color: #eeeeee;
+}
+
 
 /* ========================================
-   RESEARCH FIGURE
+   CAROUSEL CAPTION
+   ======================================== */
+
+.carousel-caption {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    padding: 80px 24px 22px;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.85),
+        rgba(0, 0, 0, 0)
+    );
+
+    color: white;
+
+    line-height: 1.45;
+}
+
+.carousel-caption-title {
+    display: block;
+
+    margin-bottom: 4px;
+
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.carousel-caption span:last-child {
+    display: block;
+
+    font-size: 0.85rem;
+
+    color: rgba(255, 255, 255, 0.92);
+}
+
+
+/* ========================================
+   CAROUSEL ARROWS
+   ======================================== */
+
+.carousel-button {
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 10;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: rgba(0, 0, 0, 0.5);
+
+    color: white;
+
+    font-size: 1.4rem;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+.carousel-button:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.carousel-button-prev {
+    left: 12px;
+}
+
+.carousel-button-next {
+    right: 12px;
+}
+
+
+/* ========================================
+   CAROUSEL DOTS
+   ======================================== */
+
+.carousel-dots {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: 12px;
+}
+
+.carousel-dot {
+    width: 9px;
+    height: 9px;
+
+    padding: 0;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #bbbbbb;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.carousel-dot:hover {
+    background-color: #777;
+}
+
+.carousel-dot.is-active {
+    background-color: #222;
+
+    transform: scale(1.15);
+}
+
+
+/* ========================================
+   OLD RESEARCH FIGURE
    ======================================== */
 
 .research-figure {
@@ -450,7 +546,6 @@ nav {
     background-color: #eeeeee;
 }
 
-
 .research-figure img {
     width: 100%;
 
@@ -460,21 +555,18 @@ nav {
 }
 
 
-
 /* ========================================
    FIGURE CAPTION
    ======================================== */
 
 .figure-caption {
     font-size: 0.82rem;
-
     font-style: italic;
 
     color: #777;
 
     line-height: 1.5;
 }
-
 
 
 /* ========================================
@@ -487,7 +579,6 @@ nav {
     padding: 26px;
 
     border: 1px solid #dddddd;
-
     border-radius: 10px;
 
     background-color: #f7f7f7;
@@ -495,59 +586,48 @@ nav {
     flex-grow: 1;
 }
 
-
 .publication-label {
     margin-bottom: 7px;
 
     font-size: 0.72rem;
-
     font-weight: bold;
 
     letter-spacing: 1.5px;
-
     text-transform: uppercase;
 
     color: #777;
 }
 
-
 .publication-info-card h4 {
     margin-bottom: 8px;
 
     font-size: 1.2rem;
-
     line-height: 1.4;
 }
-
 
 .publication-journal {
     margin-bottom: 14px;
 
     font-size: 0.95rem;
-
     font-style: italic;
 
     color: #555;
 }
 
-
 .publication-authors {
     margin-bottom: 12px;
 
     font-size: 0.88rem;
-
     line-height: 1.6;
 
     color: #555;
 }
-
 
 .publication-authors strong {
     color: #222;
 
     font-weight: 700;
 }
-
 
 .publication-year {
     margin-bottom: 18px;
@@ -557,23 +637,19 @@ nav {
     color: #777;
 }
 
-
 .publication-button {
     display: inline-block;
 
     padding: 10px 16px;
 
     border: 1px solid #222;
-
     border-radius: 6px;
 
     font-size: 0.9rem;
-
     font-weight: bold;
 
     transition: all 0.2s ease;
 }
-
 
 .publication-button:hover {
     background-color: #222;
@@ -582,27 +658,23 @@ nav {
 }
 
 
-
 /* ========================================
    PDF PREVIEW
    ======================================== */
 
 .research-paper-preview {
-    min-height: 760px;
+    min-height: 800px;
 
     display: flex;
-
     flex-direction: column;
 
     border: 1px solid #dddddd;
-
     border-radius: 10px;
 
     overflow: hidden;
 
     background-color: white;
 }
-
 
 .pdf-header {
     padding: 18px 20px;
@@ -612,30 +684,24 @@ nav {
     display: flex;
 
     justify-content: space-between;
-
     align-items: center;
 
     gap: 20px;
 }
 
-
 .pdf-label {
     margin-bottom: 2px;
 
     font-size: 0.7rem;
-
     letter-spacing: 1.5px;
-
     text-transform: uppercase;
 
     color: #777;
 }
 
-
 .pdf-header h4 {
     font-size: 1rem;
 }
-
 
 .pdf-header a {
     padding-bottom: 2px;
@@ -643,30 +709,26 @@ nav {
     border-bottom: 1px solid #222;
 
     font-size: 0.85rem;
-
     font-weight: bold;
 
     transition: opacity 0.2s ease;
 }
 
-
 .pdf-header a:hover {
     opacity: 0.55;
 }
-
 
 .research-paper-preview iframe {
     width: 100%;
 
     flex: 1;
 
-    min-height: 700px;
+    min-height: 740px;
 
     border: none;
 
     background-color: #eeeeee;
 }
-
 
 
 /* ========================================
@@ -685,7 +747,6 @@ nav {
     background-color: #eeeeee;
 }
 
-
 .project-main-image img {
     width: 100%;
 
@@ -693,7 +754,6 @@ nav {
 
     display: block;
 }
-
 
 
 /* ========================================
@@ -708,27 +768,25 @@ nav {
     gap: 35px;
 }
 
-
 .project-section {
     border-top: 1px solid #dddddd;
 
     padding-top: 15px;
 }
 
-
 .project-section h4 {
     margin-bottom: 8px;
 
-    font-size: 0.95rem;
+    font-size: 1rem;
 }
 
-
 .project-section p {
-    font-size: 0.95rem;
+    font-size: 1rem;
+
+    line-height: 1.7;
 
     color: #555;
 }
-
 
 
 /* ========================================
@@ -745,7 +803,6 @@ nav {
     margin-bottom: 45px;
 }
 
-
 .project-media-grid video {
     width: 100%;
 
@@ -757,7 +814,6 @@ nav {
 }
 
 
-
 /* ========================================
    DOWNLOAD BUTTONS
    ======================================== */
@@ -766,12 +822,10 @@ nav {
     margin-top: 35px;
 
     display: flex;
-
     flex-wrap: wrap;
 
     gap: 12px;
 }
-
 
 .download-button {
     display: inline-block;
@@ -779,23 +833,19 @@ nav {
     padding: 10px 16px;
 
     border: 1px solid #222;
-
     border-radius: 6px;
 
     font-size: 0.9rem;
-
     font-weight: bold;
 
     transition: all 0.2s ease;
 }
-
 
 .download-button:hover {
     background-color: #222;
 
     color: white;
 }
-
 
 
 /* ========================================
@@ -810,24 +860,20 @@ nav {
     gap: 25px;
 }
 
-
 .skill-category {
     padding: 25px;
 
     background-color: white;
 
     border: 1px solid #dddddd;
-
     border-radius: 10px;
 }
-
 
 .skill-category h3 {
     margin-bottom: 15px;
 
     font-size: 1.1rem;
 }
-
 
 .skill-category p {
     margin-bottom: 5px;
@@ -836,30 +882,26 @@ nav {
 }
 
 
-
 /* ========================================
    CONTACT
    ======================================== */
 
 .contact-section > p {
-    max-width: 650px;
+    max-width: 700px;
 
     font-size: 1.1rem;
 
     color: #484141;
 }
 
-
 .contact-links {
     margin-top: 30px;
 
     display: flex;
-
     flex-wrap: wrap;
 
     gap: 25px;
 }
-
 
 .contact-links a {
     font-weight: bold;
@@ -869,11 +911,9 @@ nav {
     transition: opacity 0.2s ease;
 }
 
-
 .contact-links a:hover {
     opacity: 0.55;
 }
-
 
 
 /* ========================================
@@ -893,27 +933,30 @@ footer {
 }
 
 
-
 /* ========================================
    TABLET
    ======================================== */
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
+
+    nav,
+    .hero,
+    .section {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
 
     .hero-content {
         gap: 50px;
     }
 
-
     .hero h1 {
         font-size: 4rem;
     }
 
-
     .hero-description {
         font-size: 1.25rem;
     }
-
 
     .about-layout {
         grid-template-columns: 1fr 1fr;
@@ -921,28 +964,22 @@ footer {
         gap: 35px;
     }
 
-
     .research-showcase {
         grid-template-columns: 1fr;
     }
-
 
     .research-paper-preview {
         min-height: 650px;
     }
 
-
     .research-paper-preview iframe {
         min-height: 590px;
     }
 
-
     .skills-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
 }
-
 
 
 /* ========================================
@@ -951,13 +988,16 @@ footer {
 
 @media (max-width: 700px) {
 
-
     /* NAVIGATION */
+
+    nav {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
 
     .nav-links {
         display: none;
     }
-
 
 
     /* HERO */
@@ -965,11 +1005,8 @@ footer {
     .hero {
         min-height: auto;
 
-        padding-top: 70px;
-
-        padding-bottom: 70px;
+        padding: 70px 20px;
     }
-
 
     .hero-content {
         grid-template-columns: 1fr;
@@ -977,26 +1014,21 @@ footer {
         gap: 45px;
     }
 
-
     .hero h1 {
         font-size: 3.2rem;
     }
-
 
     .hero-description {
         font-size: 1.1rem;
     }
 
-
     .hero-photo {
         justify-content: flex-start;
     }
 
-
     .hero-photo img {
         max-width: 280px;
     }
-
 
     .hero-buttons {
         flex-direction: column;
@@ -1005,15 +1037,15 @@ footer {
     }
 
 
-
     /* SECTIONS */
 
     .section {
-        padding-top: 75px;
-
-        padding-bottom: 75px;
+        padding: 75px 20px;
     }
 
+    .section-heading h2 {
+        font-size: 2.2rem;
+    }
 
 
     /* ABOUT */
@@ -1024,6 +1056,9 @@ footer {
         gap: 35px;
     }
 
+    .about-content p {
+        font-size: 1rem;
+    }
 
     .about-collage img {
         max-height: none;
@@ -1032,18 +1067,15 @@ footer {
     }
 
 
-
     /* PROJECT CARDS */
 
     .full-project {
         padding: 28px;
     }
 
-
     .project-header h3 {
         font-size: 1.7rem;
     }
-
 
 
     /* RESEARCH */
@@ -1052,16 +1084,48 @@ footer {
         grid-template-columns: 1fr;
     }
 
-
     .research-paper-preview {
         min-height: 600px;
     }
-
 
     .research-paper-preview iframe {
         min-height: 540px;
     }
 
+
+    /* CAROUSEL */
+
+    .carousel-slide img,
+    .carousel-slide video {
+        height: 300px;
+    }
+
+    .carousel-caption {
+        padding: 60px 16px 16px;
+    }
+
+    .carousel-caption-title {
+        font-size: 0.9rem;
+    }
+
+    .carousel-caption span:last-child {
+        font-size: 0.76rem;
+    }
+
+    .carousel-button {
+        width: 36px;
+        height: 36px;
+
+        font-size: 1.1rem;
+    }
+
+    .carousel-button-prev {
+        left: 8px;
+    }
+
+    .carousel-button-next {
+        right: 8px;
+    }
 
 
     /* PROJECT INFO */
@@ -1071,13 +1135,11 @@ footer {
     }
 
 
-
     /* VIDEOS */
 
     .project-media-grid {
         grid-template-columns: 1fr;
     }
-
 
 
     /* SKILLS */
@@ -1087,7 +1149,6 @@ footer {
     }
 
 
-
     /* CONTACT */
 
     .contact-links {
@@ -1095,5 +1156,4 @@ footer {
 
         align-items: flex-start;
     }
-
 }
