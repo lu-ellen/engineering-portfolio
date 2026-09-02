@@ -629,161 +629,279 @@
 
 
 
-        <!-- ========================================
-             PROJECT 02 — SMART POSTURE
-             ======================================== -->
+     <!-- ========================================
+     PROJECT 02 — SMART POSTURE
+     ======================================== -->
 
-        <article class="project-card full-project">
-
-
-            <div class="project-number">
-                Project 02
-            </div>
+<article class="project-card full-project">
 
 
-            <div class="project-header">
-
-                <p class="project-type">
-                    Wearable Technology
-                </p>
-
-                <h3>
-                    Smart Posture Monitoring System
-                </h3>
-
-            </div>
+    <div class="project-number">
+        Project 02
+    </div>
 
 
+    <div class="project-header">
 
-            <!-- MAIN IMAGE -->
+        <p class="project-type">
+            Wearable Technology
+        </p>
 
-            <div class="project-main-image">
+        <h3>
+            Smart Posture Monitoring System
+        </h3>
 
-                <img
-                    src="images/posture-project.jpg"
-                    alt="Smart posture monitoring wearable">
-
-            </div>
+    </div>
 
 
 
-            <!-- VIDEOS -->
+    <!-- ========================================
+         POSTURE MEDIA SHOWCASE
+         ======================================== -->
 
-            <div class="project-media-grid">
-
-
-                <video controls>
-
-                    <source
-                        src="videos/posture-demo-1.mp4"
-                        type="video/mp4">
-
-                    Your browser does not support video playback.
-
-                </video>
+    <div class="posture-showcase">
 
 
-                <video controls>
+        <!-- LEFT: IMAGE CAROUSEL -->
 
-                    <source
-                        src="videos/posture-demo-2.mp4"
-                        type="video/mp4">
+        <div class="research-carousel" data-carousel>
 
-                    Your browser does not support video playback.
-
-                </video>
-
-            </div>
+            <div class="carousel-viewport">
 
 
+                <!-- SLIDE 1: POSTURE WORKFLOW -->
 
-            <div class="project-grid">
+                <figure class="carousel-slide is-active">
 
+                    <img
+                        src="images/posture_workflow.png"
+                        alt="Workflow showing calibration, brief repositioning, and prolonged slouch detection">
 
-                <div class="project-section">
+                    <figcaption class="carousel-caption">
 
-                    <h4>
-                        What
-                    </h4>
+                        <span class="carousel-caption-title">
+                            Posture Detection Workflow
+                        </span>
 
-                    <p>
-                        Developed a wearable sensing system designed to detect
-                        changes in posture and body position.
-                    </p>
+                        <span>
+                            The system establishes a comfortable seated baseline, allows brief repositioning
+                            without triggering an alert, and provides a spoken reminder when poor posture
+                            is sustained for a prolonged period.
+                        </span>
 
-                </div>
+                    </figcaption>
 
-
-                <div class="project-section">
-
-                    <h4>
-                        Why
-                    </h4>
-
-                    <p>
-                        The project explored how wearable sensing could help users
-                        recognize poor posture and provide feedback before poor
-                        positioning becomes habitual.
-                    </p>
-
-                </div>
+                </figure>
 
 
-                <div class="project-section">
 
-                    <h4>
-                        How
-                    </h4>
+                <!-- SLIDE 2: SENSOR SYSTEM -->
 
-                    <p>
-                        Integrated an IMU, force-sensing resistor, and EMG sensors
-                        with an Arduino-based system to measure orientation,
-                        pressure, and muscle activity.
-                    </p>
+                <figure class="carousel-slide">
 
-                </div>
+                    <img
+                        src="images/posture_sensor_system.png"
+                        alt="Wearable posture monitoring system showing sensor placement, Arduino, and browser feedback">
+
+                    <figcaption class="carousel-caption">
+
+                        <span class="carousel-caption-title">
+                            Sensor and Feedback System
+                        </span>
+
+                        <span>
+                            Abdominal and lumbar EMG sensors and an upper-back IMU collect posture data.
+                            An Arduino processes and streams the measurements to a browser interface,
+                            which visualizes the user's posture and provides spoken feedback.
+                        </span>
+
+                    </figcaption>
+
+                </figure>
 
 
-                <div class="project-section">
 
-                    <h4>
-                        Skills Learned
-                    </h4>
+                <!-- SLIDE 3: CAD MODEL -->
 
-                    <p>
-                        Arduino, sensor integration, electronics prototyping,
-                        wearable design, data interpretation, CAD,
-                        and troubleshooting.
-                    </p>
+                <figure class="carousel-slide">
 
-                </div>
+                    <img
+                        src="images/posture_cad_model.png"
+                        alt="CAD model of the smart posture monitoring system">
+
+                    <figcaption class="carousel-caption">
+
+                        <span class="carousel-caption-title">
+                            CAD Design
+                        </span>
+
+                        <span>
+                            CAD model developed for the wearable system and integration of the sensing
+                            components and electronics.
+                        </span>
+
+                    </figcaption>
+
+                </figure>
+
 
             </div>
 
 
 
-            <!-- CAD FILES -->
+            <!-- PREVIOUS BUTTON -->
 
-            <div class="project-downloads">
+            <button
+                class="carousel-button carousel-button-prev"
+                type="button"
+                aria-label="Previous image">
 
-                <a
-                    href="files/posture-device.step"
-                    class="download-button"
-                    download>
-                    Download STEP File
-                </a>
+                &#10094;
 
-                <a
-                    href="files/posture-device.SLDPRT"
-                    class="download-button"
-                    download>
-                    Download SolidWorks File
-                </a>
+            </button>
+
+
+
+            <!-- NEXT BUTTON -->
+
+            <button
+                class="carousel-button carousel-button-next"
+                type="button"
+                aria-label="Next image">
+
+                &#10095;
+
+            </button>
+
+
+
+            <!-- NAVIGATION DOTS -->
+
+            <div class="carousel-dots">
+
+                <button
+                    class="carousel-dot is-active"
+                    type="button"
+                    aria-label="Show image 1">
+                </button>
+
+                <button
+                    class="carousel-dot"
+                    type="button"
+                    aria-label="Show image 2">
+                </button>
+
+                <button
+                    class="carousel-dot"
+                    type="button"
+                    aria-label="Show image 3">
+                </button>
 
             </div>
 
-        </article>
+        </div>
 
+
+
+        <!-- RIGHT: VIDEO -->
+
+        <div class="posture-video">
+
+            <video
+                controls
+                muted
+                playsinline
+                preload="metadata">
+
+                <source
+                    src="videos/posture-demo-1.mp4"
+                    type="video/mp4">
+
+                Your browser does not support video playback.
+
+            </video>
+
+            <p class="figure-caption">
+                Demonstration of the posture-monitoring system during testing.
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- ========================================
+         WHAT / WHY / HOW / SKILLS
+         ======================================== -->
+
+    <div class="project-grid">
+
+
+        <div class="project-section">
+
+            <h4>
+                What
+            </h4>
+
+            <p>
+                Developed a wearable sensing system designed to detect
+                changes in posture and body position.
+            </p>
+
+        </div>
+
+
+        <div class="project-section">
+
+            <h4>
+                Why
+            </h4>
+
+            <p>
+                The project explored how wearable sensing could help users
+                recognize poor posture and provide feedback before poor
+                positioning becomes habitual.
+            </p>
+
+        </div>
+
+
+        <div class="project-section">
+
+            <h4>
+                How
+            </h4>
+
+            <p>
+                Integrated an IMU, force-sensing resistor, and EMG sensors
+                with an Arduino-based system to measure orientation,
+                pressure, and muscle activity.
+            </p>
+
+        </div>
+
+
+        <div class="project-section">
+
+            <h4>
+                Skills Learned
+            </h4>
+
+            <p>
+                Arduino, sensor integration, electronics prototyping,
+                wearable design, data interpretation, CAD,
+                and troubleshooting.
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+</article>
 
 
         <!-- ========================================
